@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API - Previsão do Tempo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="main-header">
+            <div class="img-area">
+                <img src="img/logo.png">
+            </div>
+            <div class="search-area">
+                <input type="text" name="search-input" placeholder="Pesquisar na Web" id="search-input">
+            </div>
+            <div class="btn-login">
+                <img src="img/modo-escuro.png" alt="" id="theme-toggle">
+                <button>Entrar</button>
+            </div>
+        </div>
+    </header>
+    <div class="secundary-header">
+        <nav>
+            <ul>
+                <li>
+                    <a href="">Texto</a>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="">Tradutor</a>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="">Conversa</a>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="">Aplicativos</a>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="">Para negócios</a>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="">Ajuda</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="translate">
+                <div class="insert-text">
+                    <div class="title-area">
+                        <h1 id="title-page" class="title-page">Previsão do Tempo</h1>
+                    </div>
+                    <div class="select-area">
+                        <select name="country" id="country" class="choice-language">
+                            <option value="Taubaté">Taubaté (Brasil)</option>
+                            <option value="Paris">Paris (França)</option>
+                            <option value="Madrid">Madrid (Espanha)</option>
+                            <option value="Hong Kong">Hong Kong (China)</option>
+                            <option value="Phoenix">Phoenix (Estados Unidos)</option>
+                        </select>
+                    </div>
+                    <div class="btn-area">
+                        <button id="search-country">Pesquisar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por João Victor Oliveira</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>
